@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Wellness Check Up</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>A Wellness Check Up </h1>
+      
+      <div class="mood-gallery">
+        <div class="mood-item">
+          <iframe src="https://giphy.com/embed/87fCVNNj5nfTYg99YH" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+          <p><a href="https://giphy.com/gifs/surprised-flight-reacts-chrisup10k-87fCVNNj5nfTYg99YH">via GIPHY</a></p>
+          <button type="button" class="mood-button" onclick="selectMood(this, 'Surprised')">Surprised</button>
+        </div>
+        <div class="mood-item">
+          <iframe src="https://giphy.com/embed/Ld6YQCrqoWzk70ykXH" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+          <p><a href="https://giphy.com/gifs/sad-disappointed-emotional-Ld6YQCrqoWzk70ykXH">via GIPHY</a></p>
+          <button type="button" class="mood-button" onclick="selectMood(this, 'Sad')">Sad</button>
+        </div>
+        <div class="mood-item">
+          <iframe src="https://giphy.com/embed/8YeWeoq9LUBJKFi1mG" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+          <p><a href="https://giphy.com/gifs/flight-flightreacts-ftc-8YeWeoq9LUBJKFi1mG">via GIPHY</a></p>
+          <button type="button" class="mood-button" onclick="selectMood(this, 'Happy')">Happy</button>
+        </div>
+        <div class="mood-item">
+          <iframe src="https://giphy.com/embed/3o6ZtokgzQv6ThHzj2" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+          <p><a href="https://giphy.com/gifs/bored-jonah-hill-over-it-3o6ZtokgzQv6ThHzj2">via GIPHY</a></p>
+          <button type="button" class="mood-button" onclick="selectMood(this, 'Annoyed')">Annoyed</button>
+        </div>
+        <div class="mood-item">
+          <iframe src="https://giphy.com/embed/uINTCjd4W6Bborpvnc" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+          <p><a href="https://giphy.com/gifs/love-druski-coulda-been-uINTCjd4W6Bborpvnc">via GIPHY</a></p>
+          <button type="button" class="mood-button" onclick="selectMood(this, 'Angry')">Angry</button>
+        </div>
+      </div>
+
+      <div class="app-description">
+        <p>Select a gif that best describes your current mood or your mood during the day.</p>
+        <p>Then click the random button to get wellness suggestions to take care of yourself throughout your day!</p>
+      </div>
+      
+      <div class="input-container">
+        <div class="input-group">
+          <input type="text" id="task-input" placeholder="Describe why you chose that gif ...">
+          <select id="priority-input">
+            <option value="1">Happy</option>
+            <option value="2">Sad</option>
+            <option value="3" selected>Annoyed</option>
+            <option value="4">Angry</option>
+            <option value="5">Surprised</option>
+          </select>
+        </div>
+        <div class="button-group">
+          <button id="add-button" onclick="addTask()">Advice</button>
+          <button id="clear-input-button" onclick="clearInput()">Clear</button>
+          <button id="random-task-button" onclick="RandomAdvice()">Random Advice</button>
+        </div>
+      </div>
+      <div class="tasks-container">
+        <h2>Your Responses <button id="clear-tasks-button" onclick="clearTasks()">Clear All Advice</button></h2>
+        <ul id="task-list" class="task-list"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
